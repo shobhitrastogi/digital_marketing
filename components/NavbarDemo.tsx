@@ -17,20 +17,28 @@ import Link from "next/link";
 export function NavbarDemo() {
   const navItems = [
     {
+      name: "Home",
+      link: "/",
+    },
+    {
       name: "About",
       link: "/about",
     },
     {
-      name: "Projects",
-      link: "/projects",
+      name: "Web Services",
+      link: "/web-services",
     },
     {
+      name: "IT -Services",
+      link: "/it-services",
+    },
+     {
+      name: "Blogs",
+      link: "/blogs",
+    },
+     {
       name: "Contact",
       link: "/contact",
-    },
-    {
-      name: "Resume",
-      link: "/resume",
     },
   ];
 
